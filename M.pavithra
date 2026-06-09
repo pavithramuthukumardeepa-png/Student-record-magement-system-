@@ -1,0 +1,23 @@
+Title: student record management system 
+problem statement:Managing student records manually is time-consuming and can lead to errors, data duplication, and difficulty in retrieving information. Educational institutions need an efficient system to store, update, and access student details in an organized manner. The Student Record Management System provides a digital solution that simplifies record management, improves accuracy, and saves time.
+objective:The objective of the Student Record Management System is to provide an efficient and user-friendly platform for storing, managing, updating, and retrieving student information. The system helps improve data accuracy, reduce manual work, and ensure easy access to student records.
+modulus:Dashboard Module – Displays student statistics and overview.
+Add Student Module – Allows users to add new student records.
+View Students Module – Displays all student records in an organized format.
+Search Module – Enables quick searching of student information.
+Edit Student Module – Allows updating existing student details.
+Delete Student Module – Removes student records when necessary.
+Table:Module Name
+Description
+Dashboard
+Displays student statistics and overall summary.
+Add Student
+Allows users to add new student records.
+View Students
+Shows all student records in a structured format.
+Search Student
+Helps users quickly find student information.
+Edit Student
+Enables updating existing student details.
+Delete Student
+Allows removal of student records from the system.
